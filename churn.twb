@@ -1,0 +1,2079 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20231.23.0711.1149                               -->
+<workbook original-version='18.1' source-build='2023.1.4 (20231.23.0711.1149)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.AnimationOnByDefault.true...AnimationOnByDefault />
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <_.fcp.AnimationOnByDefault.false...style>
+    <_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule element='animation'>
+      <_.fcp.AnimationOnByDefault.false...format attr='animation-on' value='ao-on' />
+    </_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule>
+  </_.fcp.AnimationOnByDefault.false...style>
+  <datasources>
+    <datasource caption='churn_clean.csv+ (Multiple Connections)' inline='true' name='federated.1grszfv009kkay11njbyi09piijk' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='churn_clean' name='textscan.1yp67in0ra9fxk1cfrigv11jn2u3'>
+            <connection class='textscan' directory='C:/Users/Joshua/Downloads/f9tjr8djg83jd8c3sdf8 (1)' filename='churn_clean.csv' password='' server='' />
+          </named-connection>
+          <named-connection caption='WA_Fn-UseC_-Telco-Customer-Churn' name='textscan.16abanj1ufn99c1et7ehl1r4ngx6'>
+            <connection class='textscan' directory='C:/Users/Joshua/Downloads/archive (1)' filename='WA_Fn-UseC_-Telco-Customer-Churn.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation join='full' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[churn_clean.csv].[Customer_id]' />
+              <expression op='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[customerID]' />
+            </expression>
+          </clause>
+          <relation connection='textscan.1yp67in0ra9fxk1cfrigv11jn2u3' name='churn_clean.csv' table='[churn_clean#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='integer' name='CaseOrder' ordinal='0' />
+              <column datatype='string' name='Customer_id' ordinal='1' />
+              <column datatype='string' name='Interaction' ordinal='2' />
+              <column datatype='string' name='UID' ordinal='3' />
+              <column datatype='string' name='City' ordinal='4' />
+              <column datatype='string' name='State' ordinal='5' />
+              <column datatype='string' name='County' ordinal='6' />
+              <column datatype='integer' name='Zip' ordinal='7' />
+              <column datatype='real' name='Lat' ordinal='8' />
+              <column datatype='real' name='Lng' ordinal='9' />
+              <column datatype='integer' name='Population' ordinal='10' />
+              <column datatype='string' name='Area' ordinal='11' />
+              <column datatype='string' name='TimeZone' ordinal='12' />
+              <column datatype='string' name='Job' ordinal='13' />
+              <column datatype='integer' name='Children' ordinal='14' />
+              <column datatype='integer' name='Age' ordinal='15' />
+              <column datatype='real' name='Income' ordinal='16' />
+              <column datatype='string' name='Marital' ordinal='17' />
+              <column datatype='string' name='Gender' ordinal='18' />
+              <column datatype='string' name='Churn' ordinal='19' />
+              <column datatype='real' name='Outage_sec_perweek' ordinal='20' />
+              <column datatype='integer' name='Email' ordinal='21' />
+              <column datatype='integer' name='Contacts' ordinal='22' />
+              <column datatype='integer' name='Yearly_equip_failure' ordinal='23' />
+              <column datatype='string' name='Techie' ordinal='24' />
+              <column datatype='string' name='Contract' ordinal='25' />
+              <column datatype='string' name='Port_modem' ordinal='26' />
+              <column datatype='string' name='Tablet' ordinal='27' />
+              <column datatype='string' name='InternetService' ordinal='28' />
+              <column datatype='string' name='Phone' ordinal='29' />
+              <column datatype='string' name='Multiple' ordinal='30' />
+              <column datatype='string' name='OnlineSecurity' ordinal='31' />
+              <column datatype='string' name='OnlineBackup' ordinal='32' />
+              <column datatype='string' name='DeviceProtection' ordinal='33' />
+              <column datatype='string' name='TechSupport' ordinal='34' />
+              <column datatype='string' name='StreamingTV' ordinal='35' />
+              <column datatype='string' name='StreamingMovies' ordinal='36' />
+              <column datatype='string' name='PaperlessBilling' ordinal='37' />
+              <column datatype='string' name='PaymentMethod' ordinal='38' />
+              <column datatype='real' name='Tenure' ordinal='39' />
+              <column datatype='real' name='MonthlyCharge' ordinal='40' />
+              <column datatype='real' name='Bandwidth_GB_Year' ordinal='41' />
+              <column datatype='integer' name='Item1' ordinal='42' />
+              <column datatype='integer' name='Item2' ordinal='43' />
+              <column datatype='integer' name='Item3' ordinal='44' />
+              <column datatype='integer' name='Item4' ordinal='45' />
+              <column datatype='integer' name='Item5' ordinal='46' />
+              <column datatype='integer' name='Item6' ordinal='47' />
+              <column datatype='integer' name='Item7' ordinal='48' />
+              <column datatype='integer' name='Item8' ordinal='49' />
+            </columns>
+          </relation>
+          <relation connection='textscan.16abanj1ufn99c1et7ehl1r4ngx6' name='WA_Fn-UseC_-Telco-Customer-Churn.csv' table='[WA_Fn-UseC_-Telco-Customer-Churn#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='customerID' ordinal='0' />
+              <column datatype='string' name='gender' ordinal='1' />
+              <column datatype='string' name='SeniorCitizen' ordinal='2' />
+              <column datatype='string' name='Partner' ordinal='3' />
+              <column datatype='string' name='Dependents' ordinal='4' />
+              <column datatype='integer' name='tenure' ordinal='5' />
+              <column datatype='string' name='PhoneService' ordinal='6' />
+              <column datatype='string' name='MultipleLines' ordinal='7' />
+              <column datatype='string' name='InternetService' ordinal='8' />
+              <column datatype='string' name='OnlineSecurity' ordinal='9' />
+              <column datatype='string' name='OnlineBackup' ordinal='10' />
+              <column datatype='string' name='DeviceProtection' ordinal='11' />
+              <column datatype='string' name='TechSupport' ordinal='12' />
+              <column datatype='string' name='StreamingTV' ordinal='13' />
+              <column datatype='string' name='StreamingMovies' ordinal='14' />
+              <column datatype='string' name='Contract' ordinal='15' />
+              <column datatype='string' name='PaperlessBilling' ordinal='16' />
+              <column datatype='string' name='PaymentMethod' ordinal='17' />
+              <column datatype='real' name='MonthlyCharges' ordinal='18' />
+              <column datatype='real' name='TotalCharges' ordinal='19' />
+              <column datatype='string' name='Churn' ordinal='20' />
+            </columns>
+          </relation>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation join='full' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[churn_clean.csv].[Customer_id]' />
+              <expression op='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[customerID]' />
+            </expression>
+          </clause>
+          <relation connection='textscan.1yp67in0ra9fxk1cfrigv11jn2u3' name='churn_clean.csv' table='[churn_clean#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='integer' name='CaseOrder' ordinal='0' />
+              <column datatype='string' name='Customer_id' ordinal='1' />
+              <column datatype='string' name='Interaction' ordinal='2' />
+              <column datatype='string' name='UID' ordinal='3' />
+              <column datatype='string' name='City' ordinal='4' />
+              <column datatype='string' name='State' ordinal='5' />
+              <column datatype='string' name='County' ordinal='6' />
+              <column datatype='integer' name='Zip' ordinal='7' />
+              <column datatype='real' name='Lat' ordinal='8' />
+              <column datatype='real' name='Lng' ordinal='9' />
+              <column datatype='integer' name='Population' ordinal='10' />
+              <column datatype='string' name='Area' ordinal='11' />
+              <column datatype='string' name='TimeZone' ordinal='12' />
+              <column datatype='string' name='Job' ordinal='13' />
+              <column datatype='integer' name='Children' ordinal='14' />
+              <column datatype='integer' name='Age' ordinal='15' />
+              <column datatype='real' name='Income' ordinal='16' />
+              <column datatype='string' name='Marital' ordinal='17' />
+              <column datatype='string' name='Gender' ordinal='18' />
+              <column datatype='string' name='Churn' ordinal='19' />
+              <column datatype='real' name='Outage_sec_perweek' ordinal='20' />
+              <column datatype='integer' name='Email' ordinal='21' />
+              <column datatype='integer' name='Contacts' ordinal='22' />
+              <column datatype='integer' name='Yearly_equip_failure' ordinal='23' />
+              <column datatype='string' name='Techie' ordinal='24' />
+              <column datatype='string' name='Contract' ordinal='25' />
+              <column datatype='string' name='Port_modem' ordinal='26' />
+              <column datatype='string' name='Tablet' ordinal='27' />
+              <column datatype='string' name='InternetService' ordinal='28' />
+              <column datatype='string' name='Phone' ordinal='29' />
+              <column datatype='string' name='Multiple' ordinal='30' />
+              <column datatype='string' name='OnlineSecurity' ordinal='31' />
+              <column datatype='string' name='OnlineBackup' ordinal='32' />
+              <column datatype='string' name='DeviceProtection' ordinal='33' />
+              <column datatype='string' name='TechSupport' ordinal='34' />
+              <column datatype='string' name='StreamingTV' ordinal='35' />
+              <column datatype='string' name='StreamingMovies' ordinal='36' />
+              <column datatype='string' name='PaperlessBilling' ordinal='37' />
+              <column datatype='string' name='PaymentMethod' ordinal='38' />
+              <column datatype='real' name='Tenure' ordinal='39' />
+              <column datatype='real' name='MonthlyCharge' ordinal='40' />
+              <column datatype='real' name='Bandwidth_GB_Year' ordinal='41' />
+              <column datatype='integer' name='Item1' ordinal='42' />
+              <column datatype='integer' name='Item2' ordinal='43' />
+              <column datatype='integer' name='Item3' ordinal='44' />
+              <column datatype='integer' name='Item4' ordinal='45' />
+              <column datatype='integer' name='Item5' ordinal='46' />
+              <column datatype='integer' name='Item6' ordinal='47' />
+              <column datatype='integer' name='Item7' ordinal='48' />
+              <column datatype='integer' name='Item8' ordinal='49' />
+            </columns>
+          </relation>
+          <relation connection='textscan.16abanj1ufn99c1et7ehl1r4ngx6' name='WA_Fn-UseC_-Telco-Customer-Churn.csv' table='[WA_Fn-UseC_-Telco-Customer-Churn#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='customerID' ordinal='0' />
+              <column datatype='string' name='gender' ordinal='1' />
+              <column datatype='string' name='SeniorCitizen' ordinal='2' />
+              <column datatype='string' name='Partner' ordinal='3' />
+              <column datatype='string' name='Dependents' ordinal='4' />
+              <column datatype='integer' name='tenure' ordinal='5' />
+              <column datatype='string' name='PhoneService' ordinal='6' />
+              <column datatype='string' name='MultipleLines' ordinal='7' />
+              <column datatype='string' name='InternetService' ordinal='8' />
+              <column datatype='string' name='OnlineSecurity' ordinal='9' />
+              <column datatype='string' name='OnlineBackup' ordinal='10' />
+              <column datatype='string' name='DeviceProtection' ordinal='11' />
+              <column datatype='string' name='TechSupport' ordinal='12' />
+              <column datatype='string' name='StreamingTV' ordinal='13' />
+              <column datatype='string' name='StreamingMovies' ordinal='14' />
+              <column datatype='string' name='Contract' ordinal='15' />
+              <column datatype='string' name='PaperlessBilling' ordinal='16' />
+              <column datatype='string' name='PaymentMethod' ordinal='17' />
+              <column datatype='real' name='MonthlyCharges' ordinal='18' />
+              <column datatype='real' name='TotalCharges' ordinal='19' />
+              <column datatype='string' name='Churn' ordinal='20' />
+            </columns>
+          </relation>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <cols>
+          <map key='[Age]' value='[churn_clean.csv].[Age]' />
+          <map key='[Area]' value='[churn_clean.csv].[Area]' />
+          <map key='[Bandwidth_GB_Year]' value='[churn_clean.csv].[Bandwidth_GB_Year]' />
+          <map key='[CaseOrder]' value='[churn_clean.csv].[CaseOrder]' />
+          <map key='[Children]' value='[churn_clean.csv].[Children]' />
+          <map key='[Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[Churn]' />
+          <map key='[Churn]' value='[churn_clean.csv].[Churn]' />
+          <map key='[City]' value='[churn_clean.csv].[City]' />
+          <map key='[Contacts]' value='[churn_clean.csv].[Contacts]' />
+          <map key='[Contract (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[Contract]' />
+          <map key='[Contract]' value='[churn_clean.csv].[Contract]' />
+          <map key='[County]' value='[churn_clean.csv].[County]' />
+          <map key='[Customer_id]' value='[churn_clean.csv].[Customer_id]' />
+          <map key='[Dependents]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[Dependents]' />
+          <map key='[DeviceProtection (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[DeviceProtection]' />
+          <map key='[DeviceProtection]' value='[churn_clean.csv].[DeviceProtection]' />
+          <map key='[Email]' value='[churn_clean.csv].[Email]' />
+          <map key='[Gender]' value='[churn_clean.csv].[Gender]' />
+          <map key='[Income]' value='[churn_clean.csv].[Income]' />
+          <map key='[Interaction]' value='[churn_clean.csv].[Interaction]' />
+          <map key='[InternetService (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[InternetService]' />
+          <map key='[InternetService]' value='[churn_clean.csv].[InternetService]' />
+          <map key='[Item1]' value='[churn_clean.csv].[Item1]' />
+          <map key='[Item2]' value='[churn_clean.csv].[Item2]' />
+          <map key='[Item3]' value='[churn_clean.csv].[Item3]' />
+          <map key='[Item4]' value='[churn_clean.csv].[Item4]' />
+          <map key='[Item5]' value='[churn_clean.csv].[Item5]' />
+          <map key='[Item6]' value='[churn_clean.csv].[Item6]' />
+          <map key='[Item7]' value='[churn_clean.csv].[Item7]' />
+          <map key='[Item8]' value='[churn_clean.csv].[Item8]' />
+          <map key='[Job]' value='[churn_clean.csv].[Job]' />
+          <map key='[Lat]' value='[churn_clean.csv].[Lat]' />
+          <map key='[Lng]' value='[churn_clean.csv].[Lng]' />
+          <map key='[Marital]' value='[churn_clean.csv].[Marital]' />
+          <map key='[MonthlyCharge]' value='[churn_clean.csv].[MonthlyCharge]' />
+          <map key='[MonthlyCharges]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[MonthlyCharges]' />
+          <map key='[MultipleLines]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[MultipleLines]' />
+          <map key='[Multiple]' value='[churn_clean.csv].[Multiple]' />
+          <map key='[OnlineBackup (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[OnlineBackup]' />
+          <map key='[OnlineBackup]' value='[churn_clean.csv].[OnlineBackup]' />
+          <map key='[OnlineSecurity (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[OnlineSecurity]' />
+          <map key='[OnlineSecurity]' value='[churn_clean.csv].[OnlineSecurity]' />
+          <map key='[Outage_sec_perweek]' value='[churn_clean.csv].[Outage_sec_perweek]' />
+          <map key='[PaperlessBilling (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[PaperlessBilling]' />
+          <map key='[PaperlessBilling]' value='[churn_clean.csv].[PaperlessBilling]' />
+          <map key='[Partner]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[Partner]' />
+          <map key='[PaymentMethod (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[PaymentMethod]' />
+          <map key='[PaymentMethod]' value='[churn_clean.csv].[PaymentMethod]' />
+          <map key='[PhoneService]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[PhoneService]' />
+          <map key='[Phone]' value='[churn_clean.csv].[Phone]' />
+          <map key='[Population]' value='[churn_clean.csv].[Population]' />
+          <map key='[Port_modem]' value='[churn_clean.csv].[Port_modem]' />
+          <map key='[SeniorCitizen]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[SeniorCitizen]' />
+          <map key='[State]' value='[churn_clean.csv].[State]' />
+          <map key='[StreamingMovies (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[StreamingMovies]' />
+          <map key='[StreamingMovies]' value='[churn_clean.csv].[StreamingMovies]' />
+          <map key='[StreamingTV (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[StreamingTV]' />
+          <map key='[StreamingTV]' value='[churn_clean.csv].[StreamingTV]' />
+          <map key='[Tablet]' value='[churn_clean.csv].[Tablet]' />
+          <map key='[TechSupport (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[TechSupport]' />
+          <map key='[TechSupport]' value='[churn_clean.csv].[TechSupport]' />
+          <map key='[Techie]' value='[churn_clean.csv].[Techie]' />
+          <map key='[Tenure]' value='[churn_clean.csv].[Tenure]' />
+          <map key='[TimeZone]' value='[churn_clean.csv].[TimeZone]' />
+          <map key='[TotalCharges]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[TotalCharges]' />
+          <map key='[UID]' value='[churn_clean.csv].[UID]' />
+          <map key='[Yearly_equip_failure]' value='[churn_clean.csv].[Yearly_equip_failure]' />
+          <map key='[Zip]' value='[churn_clean.csv].[Zip]' />
+          <map key='[customerID]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[customerID]' />
+          <map key='[gender]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[gender]' />
+          <map key='[tenure]' value='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[tenure]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CaseOrder</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CaseOrder]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>CaseOrder</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer_id]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Customer_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Interaction</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Interaction]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Interaction</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>UID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[UID]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>UID</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>County</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[County]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>County</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zip</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Zip]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Zip</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Lat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Lat]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Lat</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Lng</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Lng]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Lng</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Population</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Area</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Area]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Area</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TimeZone</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[TimeZone]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>TimeZone</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Job</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Job]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Job</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Children</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Children]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Children</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Income</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Income]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Income</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Marital</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Marital]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Marital</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Churn</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Churn]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Churn</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Outage_sec_perweek</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Outage_sec_perweek]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Outage_sec_perweek</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Email</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Email]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Email</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Contacts</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Contacts]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Contacts</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Yearly_equip_failure</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Yearly_equip_failure]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Yearly_equip_failure</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Techie</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Techie]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Techie</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Contract</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Contract]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Contract</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Port_modem</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Port_modem]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Port_modem</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Tablet</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Tablet]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Tablet</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InternetService</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[InternetService]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>InternetService</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Phone</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Phone]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Phone</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Multiple</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Multiple]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Multiple</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineSecurity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OnlineSecurity]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>OnlineSecurity</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineBackup</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OnlineBackup]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>OnlineBackup</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DeviceProtection</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DeviceProtection]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>DeviceProtection</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TechSupport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[TechSupport]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>TechSupport</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingTV</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[StreamingTV]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>StreamingTV</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingMovies</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[StreamingMovies]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>StreamingMovies</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaperlessBilling</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PaperlessBilling]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>PaperlessBilling</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaymentMethod</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PaymentMethod]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>PaymentMethod</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Tenure</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Tenure]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Tenure</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MonthlyCharge</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MonthlyCharge]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>MonthlyCharge</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Bandwidth_GB_Year</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Bandwidth_GB_Year]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Bandwidth_GB_Year</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item1]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item1</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item2]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item2</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item3]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item3</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item4]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item4</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item5</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item5]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item5</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item6</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item6]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item6</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item7</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item7]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item7</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Item8</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Item8]</local-name>
+            <parent-name>[churn_clean.csv]</parent-name>
+            <remote-alias>Item8</remote-alias>
+            <ordinal>49</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customerID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customerID]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>customerID</remote-alias>
+            <ordinal>50</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>51</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SeniorCitizen</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SeniorCitizen]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>SeniorCitizen</remote-alias>
+            <ordinal>52</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Partner</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Partner]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>Partner</remote-alias>
+            <ordinal>53</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Dependents</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Dependents]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>Dependents</remote-alias>
+            <ordinal>54</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tenure</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tenure]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>tenure</remote-alias>
+            <ordinal>55</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PhoneService</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PhoneService]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>PhoneService</remote-alias>
+            <ordinal>56</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MultipleLines</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[MultipleLines]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>MultipleLines</remote-alias>
+            <ordinal>57</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InternetService</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[InternetService (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>InternetService</remote-alias>
+            <ordinal>58</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineSecurity</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OnlineSecurity (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>OnlineSecurity</remote-alias>
+            <ordinal>59</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineBackup</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[OnlineBackup (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>OnlineBackup</remote-alias>
+            <ordinal>60</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DeviceProtection</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DeviceProtection (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>DeviceProtection</remote-alias>
+            <ordinal>61</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TechSupport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[TechSupport (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>TechSupport</remote-alias>
+            <ordinal>62</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingTV</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[StreamingTV (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>StreamingTV</remote-alias>
+            <ordinal>63</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingMovies</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[StreamingMovies (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>StreamingMovies</remote-alias>
+            <ordinal>64</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Contract</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Contract (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>Contract</remote-alias>
+            <ordinal>65</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaperlessBilling</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PaperlessBilling (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>PaperlessBilling</remote-alias>
+            <ordinal>66</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaymentMethod</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PaymentMethod (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>PaymentMethod</remote-alias>
+            <ordinal>67</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MonthlyCharges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MonthlyCharges]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>MonthlyCharges</remote-alias>
+            <ordinal>68</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TotalCharges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TotalCharges]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>TotalCharges</remote-alias>
+            <ordinal>69</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Churn</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn.csv]</parent-name>
+            <remote-alias>Churn</remote-alias>
+            <ordinal>70</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='integer' hidden='true' name='[Age]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[Area]' role='dimension' type='nominal' />
+      <column caption='Bandwidth GB Year' datatype='real' hidden='true' name='[Bandwidth_GB_Year]' role='dimension' type='quantitative' />
+      <column caption='Combined Gender' datatype='string' name='[Calculation_876231661013819394]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Gender], [gender])' />
+      </column>
+      <column caption='Combined Customer ID' datatype='string' name='[Calculation_876231661014839299]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Customer_id], [customerID])' />
+      </column>
+      <column caption='Combined Churn' datatype='string' name='[Calculation_876231661015339012]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Churn], [Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Device Protection' datatype='string' name='[Calculation_876231661015777285]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([DeviceProtection], [DeviceProtection (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Tenure' datatype='real' name='[Calculation_876231661016805382]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IFNULL([Tenure], [tenure])' />
+      </column>
+      <column caption='Combined Online Backup' datatype='string' name='[Calculation_876231661017272327]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([OnlineBackup], [OnlineBackup (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Online Sercurity' datatype='string' name='[Calculation_876231661017538568]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([OnlineSecurity], [OnlineSecurity (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Multiple' datatype='string' name='[Calculation_876231661017718793]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Multiple], [MultipleLines])' />
+      </column>
+      <column caption='Combined Monthly Charge' datatype='real' name='[Calculation_876231661017927690]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IFNULL([MonthlyCharge], [MonthlyCharges])' />
+      </column>
+      <column caption='Combined Streaming TV' datatype='string' name='[Calculation_876231661019705356]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([StreamingTV], [StreamingTV (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Streaming Movies' datatype='string' name='[Calculation_876231661019881485]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([StreamingMovies], [StreamingMovies (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Tech Support' datatype='string' name='[Calculation_876231661020073998]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([TechSupport], [TechSupport (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Phone' datatype='string' name='[Calculation_876231661020340239]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([PhoneService], [Phone])' />
+      </column>
+      <column caption='Combined Paperless Billing' datatype='string' name='[Calculation_876231661020553232]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([PaperlessBilling (WA_Fn-UseC_-Telco-Customer-Churn.csv)], [PaperlessBilling])' />
+      </column>
+      <column caption='Combined Dependents' datatype='string' name='[Calculation_876231661020995601]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF ISNULL([Children]) THEN [Dependents]&#13;&#10;ELSEIF [Children] &gt; 0 THEN &quot;Yes&quot;&#13;&#10;ELSE &quot;No&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Combined Senior Citizen' datatype='string' name='[Calculation_876231661022228498]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF ISNULL([Age]) THEN [SeniorCitizen]&#13;&#10;ELSEIF [Age] &gt; 55 THEN &quot;Yes&quot;&#13;&#10;ELSE &quot;No&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Combined Internet Service' datatype='string' name='[Calculation_876231661023445012]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([InternetService], [InternetService (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Combined Contract' datatype='string' name='[Calculation_876231661023744021]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Contract], [Contract (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+      </column>
+      <column caption='Case Order' datatype='integer' hidden='true' name='[CaseOrder]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Children]' role='measure' type='quantitative' />
+      <column caption='Churn (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Churn]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='integer' hidden='true' name='[Contacts]' role='measure' type='quantitative' />
+      <column caption='Contract (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[Contract (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Contract]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[County]' role='dimension' semantic-role='[County].[Name]' type='nominal' />
+      <column caption='Customer id' datatype='string' hidden='true' name='[Customer_id]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Dependents]' role='dimension' type='nominal' />
+      <column caption='DeviceProtection (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[DeviceProtection (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Device Protection' datatype='string' hidden='true' name='[DeviceProtection]' role='dimension' type='nominal' />
+      <column datatype='integer' hidden='true' name='[Email]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[Gender]' role='dimension' type='nominal' />
+      <column datatype='real' hidden='true' name='[Income]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[Interaction]' role='dimension' type='nominal' />
+      <column caption='InternetService (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[InternetService (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Internet Service' datatype='string' hidden='true' name='[InternetService]' role='dimension' type='nominal' />
+      <column datatype='integer' hidden='true' name='[Item1]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item2]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item3]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item4]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item5]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item6]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item7]' role='measure' type='quantitative' />
+      <column datatype='integer' hidden='true' name='[Item8]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[Job]' role='dimension' type='nominal' />
+      <column aggregation='Avg' datatype='real' hidden='true' name='[Lat]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column datatype='real' hidden='true' name='[Lng]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[Marital]' role='dimension' type='nominal' />
+      <column caption='Monthly Charge' datatype='real' hidden='true' name='[MonthlyCharge]' role='measure' type='quantitative' />
+      <column caption='Monthly Charges' datatype='real' hidden='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+      <column caption='Multiple Lines' datatype='string' hidden='true' name='[MultipleLines]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Multiple]' role='dimension' type='nominal' />
+      <column caption='OnlineBackup (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[OnlineBackup (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Online Backup' datatype='string' hidden='true' name='[OnlineBackup]' role='dimension' type='nominal' />
+      <column caption='OnlineSecurity (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[OnlineSecurity (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Online Security' datatype='string' hidden='true' name='[OnlineSecurity]' role='dimension' type='nominal' />
+      <column caption='Outage sec perweek' datatype='real' hidden='true' name='[Outage_sec_perweek]' role='measure' type='quantitative' />
+      <column caption='PaperlessBilling (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[PaperlessBilling (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Paperless Billing' datatype='string' hidden='true' name='[PaperlessBilling]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Partner]' role='dimension' type='nominal' />
+      <column caption='PaymentMethod (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[PaymentMethod (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Payment Method' datatype='string' hidden='true' name='[PaymentMethod]' role='dimension' type='nominal' />
+      <column caption='Phone Service' datatype='string' hidden='true' name='[PhoneService]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Phone]' role='dimension' type='nominal' />
+      <column datatype='integer' hidden='true' name='[Population]' role='measure' type='quantitative' />
+      <column caption='Port modem' datatype='string' hidden='true' name='[Port_modem]' role='dimension' type='nominal' />
+      <column caption='Senior Citizen' datatype='string' default-role='measure' default-type='quantitative' hidden='true' name='[SeniorCitizen]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='StreamingMovies (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[StreamingMovies (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Streaming Movies' datatype='string' hidden='true' name='[StreamingMovies]' role='dimension' type='nominal' />
+      <column caption='StreamingTV (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[StreamingTV (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Streaming TV' datatype='string' hidden='true' name='[StreamingTV]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Tablet]' role='dimension' type='nominal' />
+      <column caption='TechSupport (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[TechSupport (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+      <column caption='Tech Support' datatype='string' hidden='true' name='[TechSupport]' role='dimension' type='nominal' />
+      <column datatype='string' hidden='true' name='[Techie]' role='dimension' type='nominal' />
+      <column datatype='real' hidden='true' name='[Tenure]' role='measure' type='quantitative' />
+      <column caption='Time Zone' datatype='string' hidden='true' name='[TimeZone]' role='dimension' type='nominal' />
+      <column caption='Total Charges' datatype='real' hidden='true' name='[TotalCharges]' role='measure' type='quantitative' />
+      <column datatype='string' hidden='true' name='[UID]' role='dimension' type='nominal' />
+      <column caption='Yearly equip failure' datatype='integer' hidden='true' name='[Yearly_equip_failure]' role='measure' type='quantitative' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' hidden='true' name='[Zip]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <_.fcp.ObjectModelTableType.true...column caption='churn_clean.csv' datatype='table' name='[__tableau_internal_object_id__].[churn_clean.csv_AF45429F2BEB476181A5792056A50B8E]' role='measure' type='quantitative' />
+      <column caption='Customer ID' datatype='string' hidden='true' name='[customerID]' role='dimension' type='nominal' />
+      <column caption='Gender1' datatype='string' hidden='true' name='[gender]' role='dimension' type='nominal' />
+      <column caption='Tenure1' datatype='integer' hidden='true' name='[tenure]' role='measure' type='quantitative' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='100' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order='descending' field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='Zip' />
+        <field-sort-custom-order field='Yearly_equip_failure' />
+        <field-sort-custom-order field='UID' />
+        <field-sort-custom-order field='TotalCharges' />
+        <field-sort-custom-order field='TimeZone' />
+        <field-sort-custom-order field='tenure' />
+        <field-sort-custom-order field='Tenure' />
+        <field-sort-custom-order field='Calculation_876231661016805382' />
+        <field-sort-custom-order field='TechSupport (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='Techie' />
+        <field-sort-custom-order field='TechSupport' />
+        <field-sort-custom-order field='Calculation_876231661020073998' />
+        <field-sort-custom-order field='Tablet' />
+        <field-sort-custom-order field='StreamingTV (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='StreamingMovies (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='StreamingTV' />
+        <field-sort-custom-order field='Calculation_876231661019705356' />
+        <field-sort-custom-order field='StreamingMovies' />
+        <field-sort-custom-order field='Calculation_876231661019881485' />
+        <field-sort-custom-order field='State' />
+        <field-sort-custom-order field='SeniorCitizen' />
+        <field-sort-custom-order field='Port_modem' />
+        <field-sort-custom-order field='Population' />
+        <field-sort-custom-order field='PhoneService' />
+        <field-sort-custom-order field='Calculation_876231661020340239' />
+        <field-sort-custom-order field='Phone' />
+        <field-sort-custom-order field='PaymentMethod (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='PaymentMethod' />
+        <field-sort-custom-order field='Partner' />
+        <field-sort-custom-order field='PaperlessBilling (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='Calculation_876231661020553232' />
+        <field-sort-custom-order field='PaperlessBilling' />
+        <field-sort-custom-order field='Outage_sec_perweek' />
+        <field-sort-custom-order field='OnlineSecurity (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='OnlineBackup (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='OnlineSecurity' />
+        <field-sort-custom-order field='Calculation_876231661017538568' />
+        <field-sort-custom-order field='OnlineBackup' />
+        <field-sort-custom-order field='Calculation_876231661017272327' />
+        <field-sort-custom-order field='MultipleLines' />
+        <field-sort-custom-order field='Multiple' />
+        <field-sort-custom-order field='Calculation_876231661017718793' />
+        <field-sort-custom-order field='MonthlyCharges' />
+        <field-sort-custom-order field='Calculation_876231661017927690' />
+        <field-sort-custom-order field='MonthlyCharge' />
+        <field-sort-custom-order field='Multiple Values' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Marital' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field='Lng' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Lat' />
+        <field-sort-custom-order field='Job' />
+        <field-sort-custom-order field='Item8' />
+        <field-sort-custom-order field='Item7' />
+        <field-sort-custom-order field='Item6' />
+        <field-sort-custom-order field='Item5' />
+        <field-sort-custom-order field='Item4' />
+        <field-sort-custom-order field='Item3' />
+        <field-sort-custom-order field='Item2' />
+        <field-sort-custom-order field='Item1' />
+        <field-sort-custom-order field='InternetService (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='InternetService' />
+        <field-sort-custom-order field='Calculation_876231661023445012' />
+        <field-sort-custom-order field='Interaction' />
+        <field-sort-custom-order field='Income' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='gender' />
+        <field-sort-custom-order field='Gender' />
+        <field-sort-custom-order field='Email' />
+        <field-sort-custom-order field='DeviceProtection (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='DeviceProtection' />
+        <field-sort-custom-order field='Dependents' />
+        <field-sort-custom-order field='Customer_id' />
+        <field-sort-custom-order field='customerID' />
+        <field-sort-custom-order field='County' />
+        <field-sort-custom-order field='Contract (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='Contract' />
+        <field-sort-custom-order field='Calculation_876231661023744021' />
+        <field-sort-custom-order field='Contacts' />
+        <field-sort-custom-order field='Calculation_876231661013819394' />
+        <field-sort-custom-order field='Calculation_876231661014839299' />
+        <field-sort-custom-order field='Calculation_876231661015339012' />
+        <field-sort-custom-order field='City' />
+        <field-sort-custom-order field='Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)' />
+        <field-sort-custom-order field='Churn' />
+        <field-sort-custom-order field='Children' />
+        <field-sort-custom-order field='Calculation_876231661020995601' />
+        <field-sort-custom-order field='CaseOrder' />
+        <field-sort-custom-order field='Calculation_876231661015777285' />
+        <field-sort-custom-order field='Calculation_876231661012316160' />
+        <field-sort-custom-order field='Bandwidth_GB_Year' />
+        <field-sort-custom-order field='Area' />
+        <field-sort-custom-order field='Age' />
+        <field-sort-custom-order field='Calculation_876231661022228498' />
+      </field-sort-info>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='churn_clean.csv' id='churn_clean.csv_AF45429F2BEB476181A5792056A50B8E'>
+            <properties context=''>
+              <relation join='full' type='join'>
+                <clause type='join'>
+                  <expression op='='>
+                    <expression op='[churn_clean.csv].[Customer_id]' />
+                    <expression op='[WA_Fn-UseC_-Telco-Customer-Churn.csv].[customerID]' />
+                  </expression>
+                </clause>
+                <relation connection='textscan.1yp67in0ra9fxk1cfrigv11jn2u3' name='churn_clean.csv' table='[churn_clean#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                    <column datatype='integer' name='CaseOrder' ordinal='0' />
+                    <column datatype='string' name='Customer_id' ordinal='1' />
+                    <column datatype='string' name='Interaction' ordinal='2' />
+                    <column datatype='string' name='UID' ordinal='3' />
+                    <column datatype='string' name='City' ordinal='4' />
+                    <column datatype='string' name='State' ordinal='5' />
+                    <column datatype='string' name='County' ordinal='6' />
+                    <column datatype='integer' name='Zip' ordinal='7' />
+                    <column datatype='real' name='Lat' ordinal='8' />
+                    <column datatype='real' name='Lng' ordinal='9' />
+                    <column datatype='integer' name='Population' ordinal='10' />
+                    <column datatype='string' name='Area' ordinal='11' />
+                    <column datatype='string' name='TimeZone' ordinal='12' />
+                    <column datatype='string' name='Job' ordinal='13' />
+                    <column datatype='integer' name='Children' ordinal='14' />
+                    <column datatype='integer' name='Age' ordinal='15' />
+                    <column datatype='real' name='Income' ordinal='16' />
+                    <column datatype='string' name='Marital' ordinal='17' />
+                    <column datatype='string' name='Gender' ordinal='18' />
+                    <column datatype='string' name='Churn' ordinal='19' />
+                    <column datatype='real' name='Outage_sec_perweek' ordinal='20' />
+                    <column datatype='integer' name='Email' ordinal='21' />
+                    <column datatype='integer' name='Contacts' ordinal='22' />
+                    <column datatype='integer' name='Yearly_equip_failure' ordinal='23' />
+                    <column datatype='string' name='Techie' ordinal='24' />
+                    <column datatype='string' name='Contract' ordinal='25' />
+                    <column datatype='string' name='Port_modem' ordinal='26' />
+                    <column datatype='string' name='Tablet' ordinal='27' />
+                    <column datatype='string' name='InternetService' ordinal='28' />
+                    <column datatype='string' name='Phone' ordinal='29' />
+                    <column datatype='string' name='Multiple' ordinal='30' />
+                    <column datatype='string' name='OnlineSecurity' ordinal='31' />
+                    <column datatype='string' name='OnlineBackup' ordinal='32' />
+                    <column datatype='string' name='DeviceProtection' ordinal='33' />
+                    <column datatype='string' name='TechSupport' ordinal='34' />
+                    <column datatype='string' name='StreamingTV' ordinal='35' />
+                    <column datatype='string' name='StreamingMovies' ordinal='36' />
+                    <column datatype='string' name='PaperlessBilling' ordinal='37' />
+                    <column datatype='string' name='PaymentMethod' ordinal='38' />
+                    <column datatype='real' name='Tenure' ordinal='39' />
+                    <column datatype='real' name='MonthlyCharge' ordinal='40' />
+                    <column datatype='real' name='Bandwidth_GB_Year' ordinal='41' />
+                    <column datatype='integer' name='Item1' ordinal='42' />
+                    <column datatype='integer' name='Item2' ordinal='43' />
+                    <column datatype='integer' name='Item3' ordinal='44' />
+                    <column datatype='integer' name='Item4' ordinal='45' />
+                    <column datatype='integer' name='Item5' ordinal='46' />
+                    <column datatype='integer' name='Item6' ordinal='47' />
+                    <column datatype='integer' name='Item7' ordinal='48' />
+                    <column datatype='integer' name='Item8' ordinal='49' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.16abanj1ufn99c1et7ehl1r4ngx6' name='WA_Fn-UseC_-Telco-Customer-Churn.csv' table='[WA_Fn-UseC_-Telco-Customer-Churn#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                    <column datatype='string' name='customerID' ordinal='0' />
+                    <column datatype='string' name='gender' ordinal='1' />
+                    <column datatype='string' name='SeniorCitizen' ordinal='2' />
+                    <column datatype='string' name='Partner' ordinal='3' />
+                    <column datatype='string' name='Dependents' ordinal='4' />
+                    <column datatype='integer' name='tenure' ordinal='5' />
+                    <column datatype='string' name='PhoneService' ordinal='6' />
+                    <column datatype='string' name='MultipleLines' ordinal='7' />
+                    <column datatype='string' name='InternetService' ordinal='8' />
+                    <column datatype='string' name='OnlineSecurity' ordinal='9' />
+                    <column datatype='string' name='OnlineBackup' ordinal='10' />
+                    <column datatype='string' name='DeviceProtection' ordinal='11' />
+                    <column datatype='string' name='TechSupport' ordinal='12' />
+                    <column datatype='string' name='StreamingTV' ordinal='13' />
+                    <column datatype='string' name='StreamingMovies' ordinal='14' />
+                    <column datatype='string' name='Contract' ordinal='15' />
+                    <column datatype='string' name='PaperlessBilling' ordinal='16' />
+                    <column datatype='string' name='PaymentMethod' ordinal='17' />
+                    <column datatype='real' name='MonthlyCharges' ordinal='18' />
+                    <column datatype='real' name='TotalCharges' ordinal='19' />
+                    <column datatype='string' name='Churn' ordinal='20' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='churn_clean.csv+ (Multiple Connections)' name='federated.1grszfv009kkay11njbyi09piijk' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1grszfv009kkay11njbyi09piijk'>
+            <column caption='Combined Churn' datatype='string' name='[Calculation_876231661015339012]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IFNULL([Churn], [Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+            </column>
+            <column caption='Combined Tenure' datatype='real' name='[Calculation_876231661016805382]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IFNULL([Tenure], [tenure])' />
+            </column>
+            <column caption='Churn (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+            <column datatype='string' hidden='true' name='[Churn]' role='dimension' type='nominal' />
+            <column datatype='real' hidden='true' name='[Tenure]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_876231661015339012]' derivation='Count' name='[cnt:Calculation_876231661015339012:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_876231661015339012]' derivation='None' name='[none:Calculation_876231661015339012:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_876231661016805382]' derivation='None' name='[none:Calculation_876231661016805382:qk]' pivot='key' type='quantitative' />
+            <column caption='Tenure1' datatype='integer' hidden='true' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661015339012:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Calculation_876231661015339012:nk]' />
+              <groupfilter function='member' level='[none:Calculation_876231661015339012:nk]' member='&quot;No&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661015339012:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1grszfv009kkay11njbyi09piijk].[cnt:Calculation_876231661015339012:qk]</rows>
+        <cols>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661016805382:qk]</cols>
+      </table>
+      <simple-id uuid='{53D406D9-E1E4-4DEB-980F-A78933F59594}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='churn_clean.csv+ (Multiple Connections)' name='federated.1grszfv009kkay11njbyi09piijk' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1grszfv009kkay11njbyi09piijk'>
+            <column caption='Combined Customer ID' datatype='string' name='[Calculation_876231661014839299]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IFNULL([Customer_id], [customerID])' />
+            </column>
+            <column caption='Combined Churn' datatype='string' name='[Calculation_876231661015339012]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IFNULL([Churn], [Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)])' />
+            </column>
+            <column caption='Combined Monthly Charge' datatype='real' name='[Calculation_876231661017927690]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IFNULL([MonthlyCharge], [MonthlyCharges])' />
+            </column>
+            <column caption='Churn (WA Fn-UseC -Telco-Customer-Churn.csv)' datatype='string' hidden='true' name='[Churn (WA_Fn-UseC_-Telco-Customer-Churn.csv)]' role='dimension' type='nominal' />
+            <column datatype='string' hidden='true' name='[Churn]' role='dimension' type='nominal' />
+            <column caption='Customer id' datatype='string' hidden='true' name='[Customer_id]' role='dimension' type='nominal' />
+            <column caption='Monthly Charge' datatype='real' hidden='true' name='[MonthlyCharge]' role='measure' type='quantitative' />
+            <column caption='Monthly Charges' datatype='real' hidden='true' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_876231661014839299]' derivation='Count' name='[cnt:Calculation_876231661014839299:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer ID' datatype='string' hidden='true' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_876231661015339012]' derivation='None' name='[none:Calculation_876231661015339012:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_876231661017927690]' derivation='None' name='[none:Calculation_876231661017927690:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661015339012:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1grszfv009kkay11njbyi09piijk].[cnt:Calculation_876231661014839299:qk]</rows>
+        <cols>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661017927690:qk]</cols>
+      </table>
+      <simple-id uuid='{D9048AA1-70D4-47CC-810A-B149119C85D9}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661014839299:nk]</field>
+            <field>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661015339012:nk]</field>
+            <field>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661016805382:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B882A5E1-4C9E-419C-8FC9-3AF694731426}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661015339012:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661014839299:nk]</field>
+            <field>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661015339012:nk]</field>
+            <field>[federated.1grszfv009kkay11njbyi09piijk].[none:Calculation_876231661017927690:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8A0DBF2A-F8F8-4C45-936F-F3759C275B04}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 2' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
